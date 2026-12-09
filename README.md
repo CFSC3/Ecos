@@ -15,8 +15,6 @@
 ## 📱 Sobre o Ecos
 O **Ecos** é um aplicativo Android nativo desenvolvido em **Kotlin** e **Jetpack Compose** que transforma fotografias impressas comuns em **fotos vivas em Realidade Aumentada (AR)** utilizando **ARCore (SceneView / Filament)** e **Media3 (ExoPlayer)** — sem exigir impressoras proprietárias ou servidores pagos pesados. Ao apontar a câmera para uma foto impressa vinculada a um álbum, o vídeo correspondente ganha vida sobre a superfície física no espaço 3D, unindo memória tangível e experiência imersiva.
 
-> **Status do projeto:** Fases 1 a 4 concluídas e validadas em dispositivo físico; Fase 5 finalizada com limpeza de código, suíte de testes unitários (`./gradlew testDebugUnitTest`), políticas TTL no Firestore e preparação para portfólio.
-
 ---
 
 ## 🚀 Download do Aplicativo
