@@ -69,11 +69,11 @@ O **Ecos** foi estruturado em **MVVM + Clean Architecture + Unidirectional Data 
 
 ## 🎥 Demonstração em Vídeo
 
-> O GitHub não reproduz arquivos `.mp4` nativamente dentro de tabelas de imagem — use os links abaixo apontando para seus vídeos no repositório ou na *Release* (ou `.gif` caso prefira animação direta no Markdown).
+Confira uma visão geral do **Ecos** em funcionamento, incluindo a navegação pelos álbuns, galeria e fluxo principal do aplicativo:
 
-- 🎬 **Tour Completo do Ecos (Criação, Impressão A4, AR e Visitante):** [Assistir vídeo de demonstração](https://github.com/CFSC3/Ecos/blob/main/videos/demo-ecos.mp4)
-- 🕶️ **Modo Mural em AR + Foco de Áudio:** [Assistir vídeo do Modo Mural](https://github.com/CFSC3/Ecos/blob/main/videos/modo-mural.mp4)
-- 🎟️ **Modo Visitante Efêmero (QR Code e Código Curto):** [Assistir vídeo do Modo Visitante](https://github.com/CFSC3/Ecos/blob/main/videos/modo-visitante.mp4)
+- 🎬 **Demonstração Geral (App, Galeria e Álbuns):** [Assistir / baixar vídeo na Release](https://github.com/CFSC3/Ecos/releases/latest)
+
+> O vídeo de demonstração (95 MB) é disponibilizado via *GitHub Releases* para manter o histórico do repositório leve e rápido para clonar.
 
 ---
 
