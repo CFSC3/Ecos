@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Ecos Logo" width="120">
+  <img src="app/src/main/ic_launcher-playstore.png" alt="Ecos Logo" width="120">
   <br>
   Ecos - Fotografias físicas que ganham vida em Realidade Aumentada
 </h1>
