@@ -71,7 +71,7 @@ O **Ecos** foi estruturado em **MVVM + Clean Architecture + Unidirectional Data 
 
 Confira uma visão geral do **Ecos** em funcionamento, incluindo a navegação pelos álbuns, galeria e fluxo principal do aplicativo:
 
-- 🎬 **Demonstração Geral (App, Galeria e Álbuns):** [Assistir / baixar vídeo na Release](https://github.com/CFSC3/Ecos/releases/latest)
+- 🎬 **Demonstração Geral (App, Galeria e Álbuns):** [Assistir / baixar vídeo na Release](https://github.com/CFSC3/Ecos/releases/download/v1/demonstracao-geral.mp4)
 
 > O vídeo de demonstração (95 MB) é disponibilizado via *GitHub Releases* para manter o histórico do repositório leve e rápido para clonar.
 
