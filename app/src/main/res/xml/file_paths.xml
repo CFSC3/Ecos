@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="ecos_captures"
+        path="ecos_captures/" />
+    <files-path
+        name="ecos_prints"
+        path="ecos_prints/" />
+</paths>
