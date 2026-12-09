@@ -23,7 +23,7 @@ O **Ecos** é um aplicativo Android nativo desenvolvido em **Kotlin** e **Jetpac
 
 Experimente o **Ecos** em um dispositivo Android compatível com **Google Play Services for AR (ARCore)** e câmera:
 
-<a href="https://github.com/CFSC3/Ecos/releases/latest">
+<a href="https://github.com/CFSC3/Ecos/releases/download/v1/ecos.apk">
   <img src="https://img.shields.io/badge/BAIXE_O_APLICATIVO_CLICANDO_AQUI-FF9800?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
 </a>
 
